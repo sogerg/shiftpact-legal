@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Shiftpact — Confidentialité / Privacy</title>
+<style>
+  :root { --fond: #F7F4EE; --encre: #1F2A33; --doux: #5B6670; --accent: #2E4A62; }
+  body { margin: 0; background: var(--fond); color: var(--encre); font: 16px/1.55 -apple-system, Roboto, "Segoe UI", Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { color: var(--accent); font-size: 26px; } h2 { font-size: 19px; margin-top: 28px; } h3 { font-size: 16px; }
+  .doux { color: var(--doux); font-size: 14px; } nav a { color: var(--accent); margin-right: 16px; }
+  hr { border: 0; border-top: 1px solid #DDD5C8; margin: 40px 0; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#fr">Français</a><a href="#en">English</a></nav>
+
+<section id="fr" lang="fr">
+<h1>Shiftpact — Politique de confidentialité</h1>
+<p class="doux">Dernière mise à jour : 17 octobre 2026. Éditeur : sogerg enterprise — contact : <a href="mailto:sogerg.enterprise@gmail.com">sogerg.enterprise@gmail.com</a>.</p>
+
+<h2>En bref</h2>
+<ul>
+  <li>Pas de compte, pas d'adresse e-mail, pas de numéro de téléphone demandés.</li>
+  <li>Pas de localisation (GPS), pas de photo, pas de publicité, pas de traceur publicitaire.</li>
+  <li>Les heures, les noms et les relevés sont chiffrés <strong>sur les téléphones</strong> avant tout envoi. Le relais de synchronisation ne peut pas les lire.</li>
+</ul>
+
+<h2>Ce que l'app enregistre sur votre téléphone</h2>
+<p>Le registre d'heures de votre espace (arrivées, pauses, départs, confirmations, contestations, corrections, signatures du mois, contrat simple), les noms affichés et les langues choisis par chaque personne, la clé de signature de votre appareil et les clés de l'espace. Les clés sont gardées dans le trousseau sécurisé du système (Keychain sur iPhone, Keystore sur Android) ; le registre est chiffré au repos. Ces données restent sur le téléphone tant que vous ne supprimez pas l'app.</p>
+
+<h2>Ce qui quitte votre téléphone</h2>
+<h3>Synchronisation entre les téléphones appairés</h3>
+<p>Pour que le foyer et l'employé voient le même registre, l'app envoie à un relais des messages <strong>chiffrés de bout en bout</strong> (AES-256-GCM fourni par le système, clé connue des seuls téléphones appairés). Le relais ne reçoit ni les heures, ni les noms, ni les langues. Il voit seulement : un identifiant d'espace aléatoire, des clés publiques (clé d'authentification de l'espace, clé publique de l'appareil qui a créé l'espace), la taille et l'heure de réception des messages chiffrés, et l'adresse IP de connexion (comme tout service en ligne). Le relais prévu est hébergé sur Cloudflare (Workers, région de l'Union européenne demandée). Un espace sans activité pendant 90 jours est effacé du relais ; le foyer peut aussi le supprimer. Les copies complètes restent sur les téléphones.</p>
+<p>En mode « essai sur ce téléphone », le relais fonctionne à l'intérieur du téléphone et rien n'est envoyé.</p>
+<h3>Appairage</h3>
+<p>Le QR d'invitation, affiché en face à face, ne contient pas la clé de l'espace. Le relais garde l'empreinte d'un jeton d'invitation à usage unique valable 10 minutes.</p>
+<h3>Sauvegarde</h3>
+<p>Si vous créez une sauvegarde, c'est un fichier chiffré par votre phrase secrète, que vous partagez où vous voulez. Nous n'y avons pas accès.</p>
+<h3>Notifications</h3>
+<p>Les rappels « Pointer le départ » sont des notifications locales programmées sur le téléphone, sans donnée du registre. Cette version n'envoie pas de notification push par le relais.</p>
+
+<h2>Autorisations</h2>
+<ul>
+  <li><strong>Caméra</strong> : uniquement pour lire le QR d'invitation. Aucune photo n'est prise ni gardée.</li>
+  <li><strong>Notifications</strong> (facultatif) : rappels locaux de pointage.</li>
+</ul>
+
+<h2>Ce que fait le relevé, et ce qu'il ne fait pas</h2>
+<p>Le relevé est établi et signé par les deux parties. Chaque signature prouve l'appareil qui a signé, pas l'identité de la personne. Les indications par pays (maximum hebdomadaire, heures de nuit) sont indicatives et sourcées. Shiftpact n'est pas un logiciel de paie et ne fait aucune démarche auprès d'un organisme.</p>
+
+<h2>Vos droits</h2>
+<p>Les données sont sur vos téléphones : vous pouvez les consulter, les exporter (PDF, sauvegarde) et les supprimer en désinstallant l'app. Le foyer peut supprimer l'espace du relais. Pour toute question : <a href="mailto:sogerg.enterprise@gmail.com">sogerg.enterprise@gmail.com</a>.</p>
+<p>Si un abonnement est proposé plus tard, il sera géré par l'App Store ou Google Play (et RevenueCat, qui utilise un identifiant anonyme) ; cette page sera alors mise à jour.</p>
+</section>
+
+<hr />
+
+<section id="en" lang="en">
+<h1>Shiftpact — Privacy policy</h1>
+<p class="doux">Last updated: 17 October 2026. Publisher: sogerg enterprise — contact: <a href="mailto:sogerg.enterprise@gmail.com">sogerg.enterprise@gmail.com</a>.</p>
+
+<h2>In short</h2>
+<ul>
+  <li>No account, no email address, no phone number required.</li>
+  <li>No location (GPS), no photos, no ads, no advertising trackers.</li>
+  <li>Hours, names and timesheets are encrypted <strong>on the phones</strong> before anything is sent. The sync relay cannot read them.</li>
+</ul>
+
+<h2>What the app stores on your phone</h2>
+<p>Your space's time log (arrivals, breaks, departures, confirmations, disputes, corrections, monthly signatures, simple contract), the display names and languages chosen by each person, your device's signing key and the space keys. Keys are kept in the system's secure storage (iOS Keychain, Android Keystore); the log is encrypted at rest. This data stays on the phone until you delete the app.</p>
+
+<h2>What leaves your phone</h2>
+<h3>Sync between paired phones</h3>
+<p>So that the household and the worker see the same log, the app sends <strong>end-to-end encrypted</strong> messages to a relay (system-provided AES-256-GCM, with a key known only to the paired phones). The relay never receives hours, names or languages. It only sees: a random space identifier, public keys (the space authentication key and the public key of the device that created the space), the size and reception time of encrypted messages, and the connection IP address (as with any online service). The planned relay is hosted on Cloudflare (Workers, European Union region requested). A space inactive for 90 days is erased from the relay; the household can also delete it. Full copies remain on the phones.</p>
+<p>In "trial on this phone" mode, the relay runs inside the phone and nothing is sent.</p>
+<h3>Pairing</h3>
+<p>The invitation QR, shown face to face, does not contain the space key. The relay keeps the fingerprint of a single-use invitation token valid for 10 minutes.</p>
+<h3>Backup</h3>
+<p>If you create a backup, it is a file encrypted with your passphrase that you share wherever you like. We have no access to it.</p>
+<h3>Notifications</h3>
+<p>"Clock out" reminders are local notifications scheduled on the phone, with no log data. This version sends no push notification through the relay.</p>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Camera</strong>: only to read the invitation QR. No photo is taken or kept.</li>
+  <li><strong>Notifications</strong> (optional): local clock-out reminders.</li>
+</ul>
+
+<h2>What the timesheet does, and does not do</h2>
+<p>The timesheet is drawn up and signed by both parties. Each signature proves the device that signed, not the person's identity. Country figures (weekly maximum, night hours) are for guidance only and sourced. Shiftpact is not payroll software and files nothing with any agency.</p>
+
+<h2>Your rights</h2>
+<p>The data is on your phones: you can view it, export it (PDF, backup) and delete it by uninstalling the app. The household can delete the space from the relay. Questions: <a href="mailto:sogerg.enterprise@gmail.com">sogerg.enterprise@gmail.com</a>.</p>
+<p>If a subscription is offered later, it will be handled by the App Store or Google Play (and RevenueCat, which uses an anonymous identifier); this page will be updated then.</p>
+</section>
+</main>
+</body>
+</html>
