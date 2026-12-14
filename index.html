@@ -19,7 +19,7 @@
 
 <section id="fr" lang="fr">
 <h1>Shiftpact — Politique de confidentialité</h1>
-<p class="doux">Dernière mise à jour : 17 octobre 2026. Éditeur : sogerg enterprise — contact : <a href="mailto:sogerg.enterprise@gmail.com">sogerg.enterprise@gmail.com</a>.</p>
+<p class="doux">Dernière mise à jour : 14 décembre 2026. Éditeur : sogerg enterprise — contact : <a href="mailto:sogerg.enterprise@gmail.com">sogerg.enterprise@gmail.com</a>.</p>
 
 <h2>En bref</h2>
 <ul>
@@ -33,34 +33,35 @@
 
 <h2>Ce qui quitte votre téléphone</h2>
 <h3>Synchronisation entre les téléphones appairés</h3>
-<p>Pour que le foyer et l'employé voient le même registre, l'app envoie à un relais des messages <strong>chiffrés de bout en bout</strong> (AES-256-GCM fourni par le système, clé connue des seuls téléphones appairés). Le relais ne reçoit ni les heures, ni les noms, ni les langues. Il voit seulement : un identifiant d'espace aléatoire, des clés publiques (clé d'authentification de l'espace, clé publique de l'appareil qui a créé l'espace), la taille et l'heure de réception des messages chiffrés, et l'adresse IP de connexion (comme tout service en ligne). Le relais prévu est hébergé sur Cloudflare (Workers, région de l'Union européenne demandée). Un espace sans activité pendant 90 jours est effacé du relais ; le foyer peut aussi le supprimer. Les copies complètes restent sur les téléphones.</p>
+<p>Pour que le foyer et l'employé voient le même registre, l'app envoie à un relais des messages <strong>chiffrés de bout en bout</strong> (AES-256-GCM fourni par le système, clé connue des seuls téléphones appairés). Le relais ne reçoit ni les heures, ni les noms, ni les langues. Il voit seulement : un identifiant d'espace aléatoire, des clés publiques (clé d'authentification de l'espace, clé publique de l'appareil qui a créé l'espace), la taille et l'heure de réception des messages chiffrés, et l'adresse IP de connexion (comme tout service en ligne). Le relais est hébergé sur Cloudflare (Workers, région de l'Union européenne demandée). Un espace sans activité pendant 90 jours est effacé du relais ; le foyer peut aussi le supprimer. Les copies complètes restent sur les téléphones.</p>
 <p>En mode « essai sur ce téléphone », le relais fonctionne à l'intérieur du téléphone et rien n'est envoyé.</p>
 <h3>Appairage</h3>
 <p>Le QR d'invitation, affiché en face à face, ne contient pas la clé de l'espace. Le relais garde l'empreinte d'un jeton d'invitation à usage unique valable 10 minutes.</p>
 <h3>Sauvegarde</h3>
 <p>Si vous créez une sauvegarde, c'est un fichier chiffré par votre phrase secrète, que vous partagez où vous voulez. Nous n'y avons pas accès.</p>
 <h3>Notifications</h3>
-<p>Les rappels « Pointer le départ » sont des notifications locales programmées sur le téléphone, sans donnée du registre. Cette version n'envoie pas de notification push par le relais.</p>
+<p>Les rappels « Pointer le départ » sont des notifications locales programmées sur le téléphone, sans donnée du registre. Si vous les autorisez, le relais peut aussi signaler « il y a du nouveau », sans aucun contenu : il garde pour cela un jeton de notification et une empreinte de l'appareil, et passe par le service de notifications d'Expo, puis par Apple ou Google.</p>
 
 <h2>Autorisations</h2>
 <ul>
   <li><strong>Caméra</strong> : uniquement pour lire le QR d'invitation. Aucune photo n'est prise ni gardée.</li>
-  <li><strong>Notifications</strong> (facultatif) : rappels locaux de pointage.</li>
+  <li><strong>Notifications</strong> (facultatif) : rappels de pointage et signal sans contenu quand une entrée arrive.</li>
 </ul>
 
 <h2>Ce que fait le relevé, et ce qu'il ne fait pas</h2>
-<p>Le relevé est établi et signé par les deux parties. Chaque signature prouve l'appareil qui a signé, pas l'identité de la personne. Les indications par pays (maximum hebdomadaire, heures de nuit) sont indicatives et sourcées. Shiftpact n'est pas un logiciel de paie et ne fait aucune démarche auprès d'un organisme.</p>
+<p>Le relevé est établi et signé par les deux parties. Chaque signature prouve l'appareil qui a signé, pas l'identité de la personne. Les indications par pays (durée hebdomadaire, heures de nuit) sont indicatives et sourcées. Shiftpact n'est pas un logiciel de paie et ne fait aucune démarche auprès d'un organisme.</p>
 
 <h2>Vos droits</h2>
 <p>Les données sont sur vos téléphones : vous pouvez les consulter, les exporter (PDF, sauvegarde) et les supprimer en désinstallant l'app. Le foyer peut supprimer l'espace du relais. Pour toute question : <a href="mailto:sogerg.enterprise@gmail.com">sogerg.enterprise@gmail.com</a>.</p>
-<p>Si un abonnement est proposé plus tard, il sera géré par l'App Store ou Google Play (et RevenueCat, qui utilise un identifiant anonyme) ; cette page sera alors mise à jour.</p>
+<h2>Abonnement Shiftpact Plus</h2>
+<p>L'abonnement est facultatif et ne concerne que le foyer : la personne employée n'a rien à payer. Le paiement est traité par l'App Store ou Google Play ; nous ne voyons jamais vos coordonnées bancaires. RevenueCat, notre prestataire, reçoit un identifiant anonyme, l'historique d'achat de l'app et le pays de la boutique, seulement pour ouvrir les fonctions payées. Aucune donnée du registre ne lui est transmise.</p>
 </section>
 
 <hr />
 
 <section id="en" lang="en">
 <h1>Shiftpact — Privacy policy</h1>
-<p class="doux">Last updated: 17 October 2026. Publisher: sogerg enterprise — contact: <a href="mailto:sogerg.enterprise@gmail.com">sogerg.enterprise@gmail.com</a>.</p>
+<p class="doux">Last updated: 14 December 2026. Publisher: sogerg enterprise — contact: <a href="mailto:sogerg.enterprise@gmail.com">sogerg.enterprise@gmail.com</a>.</p>
 
 <h2>In short</h2>
 <ul>
@@ -74,27 +75,28 @@
 
 <h2>What leaves your phone</h2>
 <h3>Sync between paired phones</h3>
-<p>So that the household and the worker see the same log, the app sends <strong>end-to-end encrypted</strong> messages to a relay (system-provided AES-256-GCM, with a key known only to the paired phones). The relay never receives hours, names or languages. It only sees: a random space identifier, public keys (the space authentication key and the public key of the device that created the space), the size and reception time of encrypted messages, and the connection IP address (as with any online service). The planned relay is hosted on Cloudflare (Workers, European Union region requested). A space inactive for 90 days is erased from the relay; the household can also delete it. Full copies remain on the phones.</p>
+<p>So that the household and the worker see the same log, the app sends <strong>end-to-end encrypted</strong> messages to a relay (system-provided AES-256-GCM, with a key known only to the paired phones). The relay never receives hours, names or languages. It only sees: a random space identifier, public keys (the space authentication key and the public key of the device that created the space), the size and reception time of encrypted messages, and the connection IP address (as with any online service). The relay is hosted on Cloudflare (Workers, European Union region requested). A space inactive for 90 days is erased from the relay; the household can also delete it. Full copies remain on the phones.</p>
 <p>In "trial on this phone" mode, the relay runs inside the phone and nothing is sent.</p>
 <h3>Pairing</h3>
 <p>The invitation QR, shown face to face, does not contain the space key. The relay keeps the fingerprint of a single-use invitation token valid for 10 minutes.</p>
 <h3>Backup</h3>
 <p>If you create a backup, it is a file encrypted with your passphrase that you share wherever you like. We have no access to it.</p>
 <h3>Notifications</h3>
-<p>"Clock out" reminders are local notifications scheduled on the phone, with no log data. This version sends no push notification through the relay.</p>
+<p>"Clock out" reminders are local notifications scheduled on the phone, with no log data. If you allow them, the relay can also signal that something new has arrived, with no content: for this it keeps a notification token and a fingerprint of the device, and goes through Expo's notification service, then Apple or Google.</p>
 
 <h2>Permissions</h2>
 <ul>
   <li><strong>Camera</strong>: only to read the invitation QR. No photo is taken or kept.</li>
-  <li><strong>Notifications</strong> (optional): local clock-out reminders.</li>
+  <li><strong>Notifications</strong> (optional): clock-out reminders and a signal with no content when an entry arrives.</li>
 </ul>
 
 <h2>What the timesheet does, and does not do</h2>
-<p>The timesheet is drawn up and signed by both parties. Each signature proves the device that signed, not the person's identity. Country figures (weekly maximum, night hours) are for guidance only and sourced. Shiftpact is not payroll software and files nothing with any agency.</p>
+<p>The timesheet is drawn up and signed by both parties. Each signature proves the device that signed, not the person's identity. Country figures (weekly hours, night hours) are for guidance only and sourced. Shiftpact is not payroll software and files nothing with any agency.</p>
 
 <h2>Your rights</h2>
 <p>The data is on your phones: you can view it, export it (PDF, backup) and delete it by uninstalling the app. The household can delete the space from the relay. Questions: <a href="mailto:sogerg.enterprise@gmail.com">sogerg.enterprise@gmail.com</a>.</p>
-<p>If a subscription is offered later, it will be handled by the App Store or Google Play (and RevenueCat, which uses an anonymous identifier); this page will be updated then.</p>
+<h2>Shiftpact Plus subscription</h2>
+<p>The subscription is optional and only concerns the household: the worker has nothing to pay. Payment is processed by the App Store or Google Play; we never see your bank details. RevenueCat, our provider, receives an anonymous identifier, the app's purchase history and the store country, only to unlock the paid features. No log data is sent to it.</p>
 </section>
 </main>
 </body>
